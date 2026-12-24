@@ -110,6 +110,8 @@ npx playwright-core install chromium
 node dist/cli.js --help
 ```
 
+**With the other dev tools:** [devtools-installer](https://github.com/markbac/devtools-installer) installs and updates arch-text on a Windows dev PC, in WSL or in a Windows folder, together with groma, codelens, techwright and the rest.
+
 ## Command line
 
 ```bash
